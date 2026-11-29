@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eliminación de Cuenta y Datos — Supervisor SSOMA MyS | AXSAN SYSTEMS CORPORATION</title>
-  <meta name="description" content="Portal oficial para solicitar la eliminación permanente de cuenta y datos personales en Supervisor SSOMA MyS (AXSAN SYSTEMS CORPORATION)." />
+  <title>Eliminación de Cuenta y Datos — Supervisor SSOMA MyS | Mantenimiento y Supervisión S.A.</title>
+  <meta name="description" content="Portal oficial para solicitar la eliminación permanente de cuenta y datos personales en Supervisor SSOMA MyS (Mantenimiento y Supervisión S.A.)." />
   <style>
     :root {
       /* Paleta corporativa estricta: 70% Blanco · 20% Azul · 10% Negro */
@@ -158,7 +158,7 @@
 <body>
   <div class="top-black-strip">
     <div class="wrap">
-      <span>AXSAN SYSTEMS CORPORATION · PROTECCIÓN DE DATOS 2026</span>
+      <span>MANTENIMIENTO Y SUPERVISIÓN S.A. · PROTECCIÓN DE DATOS 2026</span>
       <span><a href="./index.html">Política de Privacidad</a> · <a href="./condiciones-servicio.html">Condiciones del Servicio</a></span>
     </div>
   </div>
@@ -174,7 +174,7 @@
       </div>
       <h1>Solicitud Oficial de Eliminación de Cuenta — <span>Supervisor SSOMA MyS</span></h1>
       <p style="margin:0;color:#1f2937;font-size:14.5px;">
-        Procedimiento oficial conforme a los requisitos de Google Play Store para usuarios de <strong>Mantenimiento y Supervisión S.A.</strong> y organizaciones participantes (desarrollador: <strong>AXSAN SYSTEMS CORPORATION</strong>).
+        Procedimiento oficial conforme a Google Play Console para colaboradores de <strong>Mantenimiento y Supervisión S.A.</strong> y organizaciones participantes (desarrollador: <strong>Julio Alejandro Carrasco Contreras</strong>).
       </p>
     </div>
   </header>
@@ -183,7 +183,7 @@
     <section>
       <h2>1. Eliminación Inmediata dentro de la Aplicación Android</h2>
       <div class="callout-blue">
-        Si aún tiene la aplicación instalada en su teléfono:<br />
+        Si aún tiene la aplicación instalada en su dispositivo:<br />
         <strong>Supervisor SSOMA MyS → Menú lateral izquierdo → Ajustes (⚙️) → «🗑️ Eliminar mi Cuenta y Datos» (tocar dos veces para confirmar).</strong><br />
         Esto borra directamente su perfil privado (<code>users_private</code>), su entrada en <code>dni_directory</code>, su registro en <code>world_ranking</code>, membresías de empresas/grupos y su cuenta en Firebase Authentication.
       </div>
@@ -192,7 +192,7 @@
     <section>
       <h2>2. Solicitud Web por Correo Electrónico (Sin Instalar la App)</h2>
       <p>
-        Complete los datos de identificación de su cuenta para generar automáticamente su solicitud formal dirigida a nuestro Oficial de Privacidad (<a href="mailto:gerencia@axsancorp.com">gerencia@axsancorp.com</a>). Verificaremos su identidad y completaremos el borrado en un máximo de <strong>15 días hábiles</strong> (purga total en respaldos dentro de 30 días).
+        Complete los datos de su cuenta para generar su solicitud formal dirigida al correo oficial de eliminación de cuentas (<a href="mailto:ing.alejandro.carrasco@gmail.com">ing.alejandro.carrasco@gmail.com</a>). Verificaremos su identidad y completaremos el borrado en un máximo de <strong>15 días hábiles</strong> (purga total en respaldos dentro de 30 días).
       </p>
       <form id="del-form" onsubmit="sendDeletionMail(event)">
         <div class="form-grid">
@@ -217,7 +217,7 @@
             <textarea id="f-reason" rows="3" placeholder="Indique si desea eliminar también registros históricos competitivos vinculados."></textarea>
           </div>
           <div class="form-full">
-            <button type="submit" class="btn-primary">Enviar Solicitud a gerencia@axsancorp.com</button>
+            <button type="submit" class="btn-primary">Enviar Solicitud a ing.alejandro.carrasco@gmail.com</button>
           </div>
         </div>
       </form>
@@ -228,14 +228,14 @@
       <h2>3. Qué Datos se Eliminan y Qué Información se Conserva Temporalmente</h2>
       <ul>
         <li><strong>Datos eliminados de forma permanente:</strong> credenciales en Firebase Authentication, documento privado en <code>users_private</code>, directorio de DNI, estadísticas por norma SSOMA, membresías en empresas y grupos, y entradas de ranking individual.</li>
-        <li><strong>Datos agregados no identificables:</strong> totales numéricos anónimos de puntuación agregada por área pueden conservarse sin vinculación a su nombre, DNI ni correo electrónico; copias técnicas residuales se purgan en un máximo de 30 días calendario.</li>
+        <li><strong>Datos agregados no identificables:</strong> totales numéricos anónimos agregados por área pueden conservarse sin vinculación a su nombre, DNI ni correo electrónico; copias técnicas residuales se purgan en un máximo de 30 días calendario.</li>
       </ul>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      © 2026 <strong>AXSAN SYSTEMS CORPORATION</strong> · Supervisor SSOMA MyS · <a href="./index.html">Política de Privacidad</a> · <a href="./condiciones-servicio.html">Condiciones del Servicio</a> · <a href="mailto:gerencia@axsancorp.com">gerencia@axsancorp.com</a>
+      © 2026 <strong>Mantenimiento y Supervisión S.A.</strong> · Supervisor SSOMA MyS · Desarrollado por <strong>Julio Alejandro Carrasco Contreras</strong> · <a href="./index.html">Política de Privacidad</a> · <a href="./condiciones-servicio.html">Condiciones del Servicio</a> · <a href="mailto:ing.alejandro.carrasco@gmail.com">ing.alejandro.carrasco@gmail.com</a>
     </div>
   </footer>
 
@@ -249,7 +249,7 @@
       const reason = document.getElementById("f-reason").value.trim();
       const subj = encodeURIComponent("Eliminación de Cuenta - Supervisor SSOMA MyS (" + dni + ")");
       const body = encodeURIComponent(
-        "Estimado Equipo de Privacidad de AXSAN SYSTEMS CORPORATION:\n\n" +
+        "Estimado Julio Alejandro Carrasco Contreras (Mantenimiento y Supervisión S.A.):\n\n" +
         "Solicito la eliminación permanente de mi cuenta y datos personales asociados a la aplicación Supervisor SSOMA MyS.\n\n" +
         "- Nombre completo: " + name + "\n" +
         "- DNI: " + dni + "\n" +
@@ -260,8 +260,8 @@
       );
       const st = document.getElementById("del-status");
       st.style.display = "block";
-      st.textContent = "Abriendo cliente de correo hacia gerencia@axsancorp.com... Si no se abre automáticamente, escriba directamente a gerencia@axsancorp.com.";
-      window.location.href = "mailto:gerencia@axsancorp.com?subject=" + subj + "&body=" + body;
+      st.textContent = "Abriendo cliente de correo hacia ing.alejandro.carrasco@gmail.com... Si no se abre automáticamente, escriba directamente a ing.alejandro.carrasco@gmail.com.";
+      window.location.href = "mailto:ing.alejandro.carrasco@gmail.com?subject=" + subj + "&body=" + body;
     }
   </script>
 </body>
